@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>plataforma-ong-guilhermefernandez — Entrega III</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <a href="#/" class="logo">Plataforma <span>ONG</span> — Guilherme Fernandez</a>
+        <nav id="nav" class="nav" aria-label="principal">
+          <button id="btnMenu" class="btn-menu" aria-expanded="false" aria-controls="menuList" aria-label="Abrir menu">
+            ☰
+          </button>
+          <ul id="menuList" class="nav__list" data-open="false">
+            <li><a href="#/">Início</a></li>
+            <li><a href="#/projetos">Projetos</a></li>
+            <li><a href="#/doacoes">Doações</a></li>
+            <li><a href="#/contato">Contato</a></li>
+            <li class="cta"><a href="#/doacoes">Doar</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="app" class="container" tabindex="-1" aria-live="polite"></main>
+
+    <button id="backToTop" class="back-to-top" aria-label="Voltar ao topo">↑</button>
+
+    <footer class="footer">
+      <div class="container">
+        <small>© 2025 plataforma-ong-guilhermefernandez</small>
+        <div class="footer__actions">
+          <button id="btnPrint" class="btn-secondary">Imprimir</button>
+          <a href="#" onclick="window.open(window.location.href, '_self')" target="_blank" rel="noopener" class="btn-link" href="https://github.com/FernandezCodeForge/plataforma-ong-guilhermefernandez">Repositório</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./assets/js/app.js"></script>
+  </body>
+</html>
